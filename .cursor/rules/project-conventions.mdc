@@ -1,0 +1,12 @@
+---
+description: Core project conventions and coding standards
+alwaysApply: true
+---
+
+# Project Conventions
+
+- Prefer clear, descriptive names for files, functions, and variables.
+- Add brief comments for non-obvious logic; avoid commenting the obvious.
+- Keep functions focused; extract reusable logic into shared modules when appropriate.
+- Handle errors explicitly; avoid silent catches or empty catch blocks.
+- Use the project’s existing style (formatting, structure) when editing or adding code.
